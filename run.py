@@ -19,7 +19,7 @@ with flask_app.app_context():
             User(name="Charlie", email="charlie@example.com")
         ]
         db.session.add_all(sample_users)
-        #db.session.commit()
+        db.session.commit()
         print("Sample users added to database.")
     else:
         print("Users already exist. Skipping seeding.")
